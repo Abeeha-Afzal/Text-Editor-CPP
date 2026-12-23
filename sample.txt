@@ -1,0 +1,3 @@
+Welcome to Data Structures Project.
+Data structures make C++ powerful.
+Programmer like C++ programming and problem solving.
